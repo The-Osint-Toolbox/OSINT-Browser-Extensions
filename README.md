@@ -65,6 +65,8 @@
      <p>Image forensics: testing images for presence of viewable irregularities.</p>
     <li><a href="https://chrome.google.com/webstore/detail/photosint/gonhdjmkgfkokhkflfhkbiagbmoolhcd">PhotOSINT</a></li> 
      <p>OSINT tool for images. Scans page for images with EXIF metadata, while browsing.</p>
+    <li><a href="https://chromewebstore.google.com/detail/pixlasso/plmojdihjlobobaddaacoojdkikdkppb">PixLasso</a></li>
+     <p>Saves every image on a page, or on all open tabs, as full-size originals in one ZIP, including lazy-loaded and CSS background images.</p>
     <li><a href="https://chrome.google.com/webstore/detail/reveye-reverse-image-sear/keaaclcjhehbbapnphnmpiklalfhelgf">RevEye Reverse Image Search</a></li>
      <p>Perform a search by image. Choose between the image search engines Google, Bing, Yandex, and TinEye.</p>
     <li><a href="https://chrome.google.com/webstore/detail/screenshot-youtube/gjoijpfmdhbjkkgnmahganhoinjjpohk">Screenshot YouTube</a></li> 
