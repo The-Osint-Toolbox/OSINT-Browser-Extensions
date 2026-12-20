@@ -4,6 +4,10 @@
 </p>
 <p>The browser extensions listed on this page are available on Chrome Web Store. You may not find all the extension available on Firefox.</p>
 <p>Ensure that you are happy with what each extension does and the privacy & OPSEC implications. It is well known some extensions are malicious and some genuine ones have been hijacked. These extensions are not recommendations and other extensions are available that will do similar tasks.</p>
+<p>You may want to try the Dossier. You point Dossier at a browser extension and it gives you back a single HTML report that explains, in normal language, what that extension can see, what its code actually does, where it sends data, and who is behind it</p>
+<ul>
+    <li><a href="https://www.argeliuslabs.com/introducing-dossier-an-opsec-risk-report-for-browser-extensions/">Dossier</a></li>
+</ul>
 <br></br>
 <table>
     <tr>
