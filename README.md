@@ -174,8 +174,6 @@
 <ul>
     <li><a href="https://chromewebstore.google.com/detail/builtwith-technology-prof/dapjbgnjinbpoindlpdmhochffioedbn?hl=en">BuiltWith Technology Profiler</a></li>
      <p>Find out what the website you are visiting is built with using this extension.</p>
-    <li><a href="https://www.heycotton.app/for/osint-researchers">Cotton for OSINT Researchers and Fact-checkers</a></li>
-     <p>Chrome extension that saves a whole long page as one picture, keeps a copy of a page's words and shows what changed word by word when you return, and keeps the trail of pages that led you to a find.</p>
     <li><a href="https://chrome.google.com/webstore/detail/country-flags-ip-whois/bffjckjhidlcnenenacdahhpbacpgapo">Country Flags</a></li>
      <p>Displays country flag of website's server location, Whois and Geo info.</p>
     <li><a href="https://chrome.google.com/webstore/detail/distill-web-monitor/inlikjemeeknofckkjolnjbpehgadgge">Distill Web Monitor</a></li> 
