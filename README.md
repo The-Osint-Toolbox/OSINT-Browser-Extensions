@@ -119,6 +119,8 @@
      <p>Get information instantly about websites' terms of service and privacy policies, with ratings and summaries.</p>   
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm">uBlock Origin</a></li> 
      <p>uBlock Origin is a wide-spectrum content blocker.</p>
+    <li><a href="https://chromewebstore.google.com/detail/vpn-leak-guard-webrtc-dns/dlpikagegmmcphbaalmcedldgpnononn">VPN Leak Guard</a></li>
+     <p>Checks whether your VPN leaks your real IP through WebRTC or DNS, blocks WebRTC leaks in one click and warns when the VPN drops.</p>
 </ul>
 <br></br>
 <table>
